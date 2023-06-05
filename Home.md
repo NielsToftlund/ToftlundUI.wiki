@@ -1,1 +1,7 @@
 Welcome to the ToftlundUI wiki!
+
+ToftlundUI is a set of components for WPF 
+
+1. Window Control - Close, Restore, minimize, "always on top" buttons and a connection status icon
+2. IP 4 Address - Enter IPv4 address 
+3. Statusbar
