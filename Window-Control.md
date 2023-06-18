@@ -15,7 +15,6 @@
 		RemoveMaximizeRestore="False" 
 	/>
 		
-		
         <!--Background="White"-->
         <!--OnMouseOverBackground="Green"-->
         <!--OnMouseOverCloseBackground="Green"-->
@@ -29,18 +28,19 @@
 
 | Properties | Description |
 |---|---|
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
+| AlertForeground |  |
+| Background |  |
+| Foreground |  |
+| Icon |  |
+| IconOnTaskbar |  |
+| Name |  |
+| OnMouseOverBackground |  |
+| OnMouseOverCloseBackground |  |
+| OnMouseOverForeground |  |
+| RemoveMaximizeRestore |  |
+| Title |  |
+| ToggleWindowOnTop |  |
+| VPNaddress |  |
 
 
 
