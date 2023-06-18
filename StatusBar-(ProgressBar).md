@@ -1,4 +1,18 @@
 ## Examples
+`     
+xmlns:MyNamespace="clr-namespace:ToftlundUI;assembly=ToftlundUI"
+   
+<MyNamespace:StatusBar Grid.Row="1" x:Name="ccStatus"  
+                               Maximum="100" 
+                               Value="46" 
+                               Minimum="0" 
+                               TextOnStatusBar="Text on the progressbar" 
+                               Foreground="#9C27B0" 
+                               ShowTimeEstimate="True"
+                               ShowProgressNumber ="True"
+                               />
+`
+
 
 ## Properties
 
