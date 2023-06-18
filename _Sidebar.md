@@ -1,4 +1,4 @@
 Menu
 
-[Statusbar](Statusbar)
+[ProgressBar](ProgressBar)
 
