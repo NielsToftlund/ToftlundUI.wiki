@@ -4,4 +4,4 @@ ToftlundUI is a set of components for WPF
 
 1. Window Control - Close, Restore, minimize, "always on top" buttons and a connection status icon
 2. IP 4 Address - Enter IPv4 address 
-3. [ProgressBar](StatusBar (ProgressBar))
+3. [ProgressBar](StatusBar-(ProgressBar))
