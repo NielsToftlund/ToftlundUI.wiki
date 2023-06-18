@@ -1,7 +1,8 @@
 ## Examples
-```xml     
-xmlns:MyNamespace="clr-namespace:ToftlundUI;assembly=ToftlundUI"
-   
+```xml   
+<Window xmlns:MyNamespace="clr-namespace:ToftlundUI;assembly=ToftlundUI"/>
+   <Grid>
+
 <MyNamespace:StatusBar Grid.Row="1" x:Name="ccStatus"  
                                Maximum="100" 
                                Value="46" 
@@ -11,7 +12,8 @@ xmlns:MyNamespace="clr-namespace:ToftlundUI;assembly=ToftlundUI"
                                ShowTimeEstimate="True"
                                ShowProgressNumber ="True"
                                />
-`
+</Grid>
+```
 
 
 ## Properties
