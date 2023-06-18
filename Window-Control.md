@@ -27,19 +27,19 @@
 ## Properties
 | Properties | Description |
 |---|---|
-| AlertForeground |  |
+| AlertForeground | when VPN is lost |
 | Background |  |
 | Foreground |  |
-| Icon |  |
-| IconOnTaskbar |  |
+| Icon | imagefile for small icon on titlebar |
+| IconOnTaskbar | use the Icon on the taskbar |
 | Name |  |
 | OnMouseOverBackground |  |
 | OnMouseOverCloseBackground |  |
 | OnMouseOverForeground |  |
-| RemoveMaximizeRestore |  |
-| Title |  |
-| ToggleWindowOnTop |  |
-| VPNaddress |  |
+| RemoveMaximizeRestore | remove the window controls so only close is left |
+| Title | Text on Titlebar |
+| ToggleWindowOnTop | show icon for pin windows on top |
+| VPNaddress | Ip 4 address for VPN |
 
 ## Methods
 | Methods | Description |
