@@ -1,5 +1,5 @@
 ## Examples
-`     
+```xml     
 xmlns:MyNamespace="clr-namespace:ToftlundUI;assembly=ToftlundUI"
    
 <MyNamespace:StatusBar Grid.Row="1" x:Name="ccStatus"  
