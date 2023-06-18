@@ -1,4 +1,0 @@
-Menu
-
-[ProgressBar](ProgressBar)
-
