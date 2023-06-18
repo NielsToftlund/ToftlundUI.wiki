@@ -7,7 +7,7 @@
 ## Properties
 
 | Properties | Description |
-|---|---|
+
 | Foreground | Gets or sets a brush of the progressbar |
 | Maximum | Gets or sets the highest possible value of the progress. |
 | Minimum | Gets or sets the lowest possible value of the progress. |
