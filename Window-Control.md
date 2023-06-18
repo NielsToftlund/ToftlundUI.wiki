@@ -25,7 +25,6 @@
 
 
 ## Properties
-
 | Properties | Description |
 |---|---|
 | AlertForeground |  |
@@ -42,5 +41,7 @@
 | ToggleWindowOnTop |  |
 | VPNaddress |  |
 
-
-
+## Methods
+| Methods | Description |
+|---|---|
+| ConnectionStatus | Gets the stataus of connections (Updates connection icon) returns (NoConnection, Connected, VpnConnection, LostVpnConnection) |
